@@ -110,9 +110,9 @@ END WEB_PORTFOLIO -->
 ## `03` / studio_news.rss
 
 <!-- START:STUDIO_UPDATES -->
-- **04 Oct 2026** — Chaos Among Realms 0.0.5.9: UE5.8, a Reworked Abyss and What Comes Next
-- **23 Sep 2026** — A More Flexible Dungeon Generator: Backtracking, Staged Builds and Prebuilt Rooms
-- **14 Sep 2026** — Hotfix 0.0.5.8.2: Goodbye to the Ghost “Access Verified” Card
+- **23 Nov 2026** — We’re Dropping Multiplayer: Chaos Among Realms Will Be Single-Player
+- **22 Nov 2026** — Two Weeks Down: A Broken PC, a Delayed Update and What Comes Next
+- **22 Nov 2026** — DUNGEON BLUEPRINT FORGE Can Now Build Dungeons Across Several Floors
 <!-- END:STUDIO_UPDATES -->
 
 <sub>Latest published articles from aikogx.es/feed/ · refreshed daily. Publication dates are shown above.</sub>
