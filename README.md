@@ -110,9 +110,9 @@ END WEB_PORTFOLIO -->
 ## `03` / studio_news.rss
 
 <!-- START:STUDIO_UPDATES -->
+- **03 Dec 2026** — The AikoGx Launcher Is Retiring: The Game Moves to itch.io
 - **23 Nov 2026** — We’re Dropping Multiplayer: Chaos Among Realms Will Be Single-Player
 - **22 Nov 2026** — Two Weeks Down: A Broken PC, a Delayed Update and What Comes Next
-- **22 Nov 2026** — DUNGEON BLUEPRINT FORGE Can Now Build Dungeons Across Several Floors
 <!-- END:STUDIO_UPDATES -->
 
 <sub>Latest published articles from aikogx.es/feed/ · refreshed daily. Publication dates are shown above.</sub>
