@@ -110,9 +110,9 @@ END WEB_PORTFOLIO -->
 ## `03` / studio_news.rss
 
 <!-- START:STUDIO_UPDATES -->
-- **03 Dec 2026** — The AikoGx Launcher Is Retiring: The Game Moves to itch.io
-- **23 Nov 2026** — We’re Dropping Multiplayer: Chaos Among Realms Will Be Single-Player
-- **22 Nov 2026** — Two Weeks Down: A Broken PC, a Delayed Update and What Comes Next
+- **09 Dec 2026** — AikoGx Studios Pauses Until 14 January: Thank You for This Year
+- **09 Dec 2026** — How to Play 0.0.5.8.5: The Test Map, the Build and the Cave
+- **09 Dec 2026** — Chaos Among Realms: Reborn 0.0.5.8.5 Is Out Now on itch.io
 <!-- END:STUDIO_UPDATES -->
 
 <sub>Latest published articles from aikogx.es/feed/ · refreshed daily. Publication dates are shown above.</sub>
